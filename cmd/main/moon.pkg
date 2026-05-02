@@ -1,0 +1,10 @@
+import {
+  "thesparq/download_cli" @app,
+  "moonbitlang/core/env",
+  "moonbitlang/async",
+}
+
+options(
+  "is-main": true,
+  link: { "native": { "cc": "gcc" } },
+)
